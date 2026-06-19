@@ -1,0 +1,9 @@
+{
+    "name": "PWA Background Sync",
+    "short_name": "PWA Sync",
+    "description": "Exemple simple de Background Sync avec une PWA",
+    "start_url": "./index.html",
+    "display": "standalone",
+    "background_color": "#eff6ff",
+    "theme_color": "#1d4ed8"
+}

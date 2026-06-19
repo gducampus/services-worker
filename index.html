@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#1d4ed8">
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="style.css">
+    <title>PWA Background Sync</title>
+</head>
+<body>
+
+    <main class="container">
+        <h1>Background Sync</h1>
+
+        <p>
+            Le message sera envoyé immédiatement si vous êtes en ligne,
+            ou automatiquement au retour de la connexion.
+        </p>
+
+        <form id="messageForm">
+            <label for="message">Votre message</label>
+
+            <input
+                type="text"
+                id="message"
+                placeholder="Saisissez un message"
+                required
+            >
+
+            <button type="submit">Envoyer</button>
+        </form>
+
+        <p id="status">Application prête.</p>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
